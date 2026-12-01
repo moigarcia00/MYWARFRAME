@@ -141,8 +141,8 @@ export const SKINS = {
   ],
   "Dagath": [
     { nombre: "Original", img: null, desc: "" },
-    { nombre: "Immortal", img: "img/skins/Dagath/DagathImmortal.webp", desc: "" },
-    { nombre: "Yfari", img: "img/skins/Dagath/DagathYfari.webp", desc: "" },
+    { nombre: "Immortal", img: "/skins/Dagath/DagathImmortal.webp", desc: "" },
+    { nombre: "Yfari", img: "/skins/Dagath/DagathYfari.webp", desc: "" },
     { nombre: "Yhavan", img: "/skins/Dagath/DagathYhavan.png", desc: "" },
   ],
   "Dante": [
